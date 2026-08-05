@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+Data/
+
+*.egg-info
+
+# Virtual environments
+.venv
+
+#Fichier temporaires
+*.~
+
+
+#fichers BD
+
+*.csv
+*.parquet
+*.sql
+*.db
+*.txt #Ignorer tous les fichier .txt
+*.Rhistory
+*.python-version
+# Ne pas commit les docx
+*.doc
+
+
+# FIchier à conserver 
+!Data/prix.csv
