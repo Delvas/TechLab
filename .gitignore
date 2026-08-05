@@ -4,7 +4,10 @@ __pycache__/
 build/
 dist/
 wheels/
-Data/
+
+
+Data/*
+
 
 *.egg-info
 
@@ -29,4 +32,4 @@ Data/
 
 
 # FIchier à conserver 
-!Data/prix.csv
+!Data/vente/prix.csv
