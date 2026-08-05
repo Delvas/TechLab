@@ -29,4 +29,4 @@ Data/
 
 
 # FIchier à conserver 
-!Data/prix.csv
+!Data/**/prix.csv
